@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# Environment files — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Uploads (runtime-generated)
+packages/api/uploads/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Drizzle local artifacts
+packages/api/src/db/migrations/meta/_journal.json
+
+# Claude internal tooling
+.claude/

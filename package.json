@@ -1,0 +1,24 @@
+{
+  "name": "plotter",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel --filter './packages/*' dev",
+    "dev:api": "pnpm --filter @plotter/api dev",
+    "dev:collab": "pnpm --filter @plotter/collab dev",
+    "dev:web": "pnpm --filter @plotter/web dev",
+    "build": "pnpm --filter @plotter/shared build && pnpm --filter './packages/*' build",
+    "db:generate": "pnpm --filter @plotter/api db:generate",
+    "db:migrate": "pnpm --filter @plotter/api db:migrate",
+    "db:studio": "pnpm --filter @plotter/api db:studio",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}
