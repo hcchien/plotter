@@ -1,0 +1,30 @@
+{
+  "name": "@plotter/collab",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@hocuspocus/extension-database": "^2.13.5",
+    "@hocuspocus/extension-logger": "^2.13.5",
+    "@hocuspocus/server": "^2.13.5",
+    "@tiptap/extension-collaboration": "^2.4.0",
+    "@tiptap/pm": "^2.4.0",
+    "dotenv": "^16.4.5",
+    "drizzle-orm": "^0.31.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.12.0",
+    "yjs": "^13.6.18",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/node": "^20.14.0",
+    "@types/pg": "^8.11.6",
+    "tsx": "^4.15.7",
+    "typescript": "^5.4.5"
+  }
+}
